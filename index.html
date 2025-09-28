@@ -1,0 +1,47 @@
+<!-- STRUCTURE -->
+ <!DOCTYPE html>
+ <html lang="en">
+ <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Devina's Calculator</title>
+    <link rel="stylesheet" href="style.css">
+ </head>
+ <body>
+    <h1>Devina's Calculator</h1>
+    <p>This is a really poorly made calculator made by me (Devina). Please limit yourself to a single calculation. <br>
+        Allowed: 3 + 5 <br>
+        Not Allowed: 3 + 5 - 4
+    </p>
+    <div id="main-calc">
+        <p id="output"></p>
+        <div id="all-buttons">
+            <div>
+                <button type="button" onclick="addInput(1)">1</button>
+                <button type="button" onclick="addInput(2)">2</button>
+                <button type="button" onclick="addInput(3)">3</button>
+                <button type="button" class="operator" onclick="addInput('+')">+</button>
+            </div>
+            <div>
+                <button type="button" onclick="addInput(4)">4</button>
+                <button type="button" onclick="addInput(5)">5</button>
+                <button type="button" onclick="addInput(6)">6</button>
+                <button type="button" class="operator" onclick="addInput('-')">-</button>
+            </div>
+            <div>
+                <button type="button" onclick="addInput(7)">7</button>
+                <button type="button" onclick="addInput(8)">8</button>
+                <button type="button" onclick="addInput(9)">9</button>
+                <button type="button" class="operator" onclick="addInput('*')">x</button>
+            </div>
+            <div>
+                <button type="button" class="submit" onclick="clearOutput()">AC</button> 
+                <button type="button" onclick="addInput(0)">0</button>
+                <button type="button" class="submit" onclick="solveEquation()">=</button>
+                <button type="button" class="operator" onclick="addInput('/')">÷</button>
+            </div>
+        </div>
+    </div>
+    <script src="index.js"></script>
+ </body>
+ </html>
